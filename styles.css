@@ -1,0 +1,11 @@
+.container{
+    background-color: aqua;
+    border: 3px solid gray;
+    text-align: center;
+    width: 70%;
+    padding: 20px;
+    color: black;
+}
+body{
+    background-image: url(https://media.istockphoto.com/id/536754333/vector/very-complicated-math-formula-on-blackboard.jpg?s=612x612&w=0&k=20&c=_ynD7iJIaB4nDY9TLw55A_jnV0143Z3rLwFyaI-Yd3o=);
+}
